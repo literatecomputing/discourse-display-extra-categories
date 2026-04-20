@@ -103,7 +103,7 @@ class ExtraCategoriesList extends Component {
 
   <template>
     {{#if this.visibleCategories.length}}
-      <section class="category-grid extra-categories-grid">
+      <section class="extra-categories-grid">
         {{#each this.visibleCategories as |category|}}
           <ExtraCategoryCard @category={{category}} />
         {{/each}}
