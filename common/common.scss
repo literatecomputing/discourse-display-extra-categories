@@ -13,18 +13,14 @@
   }
 }
 
-.extra-categories-grid {
-  align-items: stretch;
-}
-
 .extra-category-card-wrapper {
-  height: 100%;
+  display: flex;
 }
 
 .extra-category-card {
   display: flex;
   flex-direction: column;
-  height: 100%;
+  flex: 1;
 
   .category-card-content {
     flex-grow: 1;
