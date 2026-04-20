@@ -49,3 +49,11 @@
     width: 100%;
   }
 }
+.category-card {
+  box-sizing: border-box; /* Padding and border will now be inside the height */
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  /* If you have a height set here, border-box will keep it accurate */
+  height: 100%; 
+}
