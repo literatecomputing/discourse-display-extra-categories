@@ -1,2 +1,21 @@
-example_setting:
-  default: true
+extra_categories:
+  default: []
+  type: objects
+  schema:
+    name: extra_categories
+    properties:
+      name:
+        type: string
+        required: true
+      description:
+        type: string
+      logo_url:
+        type: string
+      icon:
+        type: string
+        default: "lock"
+      color:
+        type: string
+        default: "aaaaaa"
+      group:
+        type: string

@@ -2,4 +2,4 @@ en:
   theme_metadata:
     description: Show "categories" that users can't see
     settings:
-      example_setting: A description of a setting.
+      extra_categories: Categories to display to users who cannot access them
