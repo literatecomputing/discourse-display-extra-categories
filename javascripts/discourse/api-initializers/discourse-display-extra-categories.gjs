@@ -69,7 +69,9 @@ class ExtraCategoryCard extends Component {
         {{#if @category.group}}
           <div class="extra-category-footer">
             <button
-              class="btn btn-primary request-membership-btn" type="button" {{on "click" (fn this.requestToJoin @category.group)}}
+              class="btn btn-primary request-membership-btn"
+              type="button"
+              {{on "click" (fn this.requestToJoin @category.group)}}
             >
               Request to Join
             </button>
