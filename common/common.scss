@@ -13,15 +13,21 @@
   }
 }
 
+.extra-categories-grid {
+  align-items: stretch;
+}
+
 .extra-category-card-wrapper {
-  height: auto !important;
+  height: 100%;
 }
 
 .extra-category-card {
-  height: auto !important;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
 
   .category-card-content {
-    flex-grow: 0;
+    flex-grow: 1;
   }
 }
 
