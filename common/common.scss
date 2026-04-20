@@ -13,6 +13,21 @@
   }
 }
 
+.extra-categories-grid {
+  display: grid !important;
+  grid-template-columns: repeat(3, 1fr);
+  align-items: stretch;
+  gap: 1em;
+
+  @media (max-width: 768px) {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  @media (max-width: 480px) {
+    grid-template-columns: 1fr;
+  }
+}
+
 .extra-category-card-wrapper {
   display: flex;
 }
