@@ -1,21 +1,25 @@
+import Component from "@glimmer/component";
 import { fn } from "@ember/helper";
 import { on } from "@ember/modifier";
 import { action } from "@ember/object";
 import { service } from "@ember/service";
 import { htmlSafe } from "@ember/template";
-import Component from "@glimmer/component";
 import RequestGroupMembershipForm from "discourse/components/modal/request-group-membership-form";
 import dIcon from "discourse/helpers/d-icon";
-import { apiInitializer } from "discourse/lib/api";
 import { ajax } from "discourse/lib/ajax";
+import { apiInitializer } from "discourse/lib/api";
 
 class ExtraCategoryCard extends Component {
   @service modal;
 
   get logoUrl() {
     const { logo_url, icon } = this.args.category;
-    if (logo_url) return logo_url;
-    if (icon?.startsWith("http") || icon?.startsWith("//")) return icon;
+    if (logo_url) {
+      return logo_url;
+    }
+    if (icon?.startsWith("http") || icon?.startsWith("//")) {
+      return icon;
+    }
     return null;
   }
 
@@ -48,7 +52,7 @@ class ExtraCategoryCard extends Component {
         <div class="category-card-header">
           {{#if this.logoUrl}}
             <div class="category-logo">
-              <img src={{this.logoUrl}} alt={{@category.name}}>
+              <img src={{this.logoUrl}} alt={{@category.name}} />
             </div>
           {{else}}
             <div class="category-logo extra-category-icon">
@@ -65,8 +69,7 @@ class ExtraCategoryCard extends Component {
         {{#if @category.group}}
           <div class="extra-category-footer">
             <button
-              class="btn btn-primary request-membership-btn"
-              {{on "click" (fn this.requestToJoin @category.group)}}
+              class="btn btn-primary request-membership-btn" type="button" {{on "click" (fn this.requestToJoin @category.group)}}
             >
               Request to Join
             </button>
