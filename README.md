@@ -1,5 +1,8 @@
 # discourse-display-extra-categories
 
-**Theme Summary**
+**Do Not Install**
 
-For more information, please see: **url to meta topic**
+This was written for someone with a custom category display, so it won't work on any other site.
+
+Do not use this unless you are already using it. :-)
+
